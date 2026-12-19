@@ -49,3 +49,10 @@ cargo install cargo-vcpkg
 cargo vcpkg build
 cargo build
 ```
+
+## macOS
+
+```
+brew install cmake nasm pkgconfig libheif
+cargo build
+```
